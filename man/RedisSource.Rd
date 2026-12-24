@@ -16,7 +16,6 @@ Reads and writes the queue to a redis db
 \item \href{#method-RedisSource-pop}{\code{RedisSource$pop()}}
 \item \href{#method-RedisSource-push}{\code{RedisSource$push()}}
 \item \href{#method-RedisSource-destroy}{\code{RedisSource$destroy()}}
-\item \href{#method-RedisSource-finalize}{\code{RedisSource$finalize()}}
 \item \href{#method-RedisSource-clone}{\code{RedisSource$clone()}}
 }
 }
@@ -94,14 +93,6 @@ Cleans up source after use.
 \if{html}{\out{<div class="r">}}\preformatted{RedisSource$destroy()}\if{html}{\out{</div>}}
 }
 
-}
-\if{html}{\out{<hr>}}
-\if{html}{\out{<a id="method-RedisSource-finalize"></a>}}
-\if{latex}{\out{\hypertarget{method-RedisSource-finalize}{}}}
-\subsection{Method \code{finalize()}}{
-finalize
-\subsection{Usage}{
-\if{html}{\out{<div class="r">}}\preformatted{RedisSource$finalize()}\if{html}{\out{</div>}}
 }
 
 }
