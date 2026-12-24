@@ -32,7 +32,6 @@ A Class for reading and executing tasks from a source
 \item \href{#method-Consumer-clearHandlers}{\code{Consumer$clearHandlers()}}
 \item \href{#method-Consumer-removeHandler}{\code{Consumer$removeHandler()}}
 \item \href{#method-Consumer-initHandlers}{\code{Consumer$initHandlers()}}
-\item \href{#method-Consumer-finalize}{\code{Consumer$finalize()}}
 \item \href{#method-Consumer-clone}{\code{Consumer$clone()}}
 }
 }
@@ -189,14 +188,6 @@ Adds default handlers.
 \if{html}{\out{<div class="r">}}\preformatted{Consumer$initHandlers()}\if{html}{\out{</div>}}
 }
 
-}
-\if{html}{\out{<hr>}}
-\if{html}{\out{<a id="method-Consumer-finalize"></a>}}
-\if{latex}{\out{\hypertarget{method-Consumer-finalize}{}}}
-\subsection{Method \code{finalize()}}{
-cleans up object.
-\subsection{Usage}{
-\if{html}{\out{<div class="r">}}\preformatted{Consumer$finalize()}\if{html}{\out{</div>}}
 }
 
 }
