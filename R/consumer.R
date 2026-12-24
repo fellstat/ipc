@@ -19,6 +19,10 @@ Consumer <- R6Class(
         do.call(f, obj[[2]], envir = env)
       }
       self$addHandler(func, "doCall")
+    },
+
+    finalize = function() {
+      self$stop()
     }
   ),
   public=list(
@@ -151,11 +155,6 @@ Consumer <- R6Class(
     initHandlers = function(){
       private$addfunctionHandler()
       private$addEvalHandler()
-    },
-
-    #' @description cleans up object.
-    finalize = function() {
-      self$stop()
     }
   )
 )
