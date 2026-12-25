@@ -29,7 +29,6 @@ displying Shiny notifictions.
 <li><span class="pkg-link" data-pkg="ipc" data-topic="Consumer" data-id="addHandler"><a href='../../ipc/html/Consumer.html#method-Consumer-addHandler'><code>ipc::Consumer$addHandler()</code></a></span></li>
 <li><span class="pkg-link" data-pkg="ipc" data-topic="Consumer" data-id="clearHandlers"><a href='../../ipc/html/Consumer.html#method-Consumer-clearHandlers'><code>ipc::Consumer$clearHandlers()</code></a></span></li>
 <li><span class="pkg-link" data-pkg="ipc" data-topic="Consumer" data-id="consume"><a href='../../ipc/html/Consumer.html#method-Consumer-consume'><code>ipc::Consumer$consume()</code></a></span></li>
-<li><span class="pkg-link" data-pkg="ipc" data-topic="Consumer" data-id="finalize"><a href='../../ipc/html/Consumer.html#method-Consumer-finalize'><code>ipc::Consumer$finalize()</code></a></span></li>
 <li><span class="pkg-link" data-pkg="ipc" data-topic="Consumer" data-id="getSource"><a href='../../ipc/html/Consumer.html#method-Consumer-getSource'><code>ipc::Consumer$getSource()</code></a></span></li>
 <li><span class="pkg-link" data-pkg="ipc" data-topic="Consumer" data-id="initialize"><a href='../../ipc/html/Consumer.html#method-Consumer-initialize'><code>ipc::Consumer$initialize()</code></a></span></li>
 <li><span class="pkg-link" data-pkg="ipc" data-topic="Consumer" data-id="removeHandler"><a href='../../ipc/html/Consumer.html#method-Consumer-removeHandler'><code>ipc::Consumer$removeHandler()</code></a></span></li>
