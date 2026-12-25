@@ -95,7 +95,6 @@ Cleans up source after use.
 
 }
 
-}
 \if{html}{\out{<hr>}}
 \if{html}{\out{<a id="method-RedisSource-clone"></a>}}
 \if{latex}{\out{\hypertarget{method-RedisSource-clone}{}}}
