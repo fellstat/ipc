@@ -190,7 +190,6 @@ Adds default handlers.
 
 }
 
-}
 \if{html}{\out{<hr>}}
 \if{html}{\out{<a id="method-Consumer-clone"></a>}}
 \if{latex}{\out{\hypertarget{method-Consumer-clone}{}}}
