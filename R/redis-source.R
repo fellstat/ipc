@@ -33,6 +33,9 @@ RedisSource <- R6Class(
   "RedisSource",
   private = list(
     config = NULL,
+    finalize = function() {
+      setRedisConnection(private$id, NULL)
+    },
 
     id = NULL
   ),
@@ -104,11 +107,6 @@ RedisSource <- R6Class(
     destroy = function(){
       con <- self$getRedisConnection()
       con$DEL(private$id)
-      setRedisConnection(private$id, NULL)
-    },
-
-    #' @description finalize
-    finalize = function() {
       setRedisConnection(private$id, NULL)
     }
   )
